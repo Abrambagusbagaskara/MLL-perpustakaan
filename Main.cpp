@@ -154,7 +154,7 @@ int main() {
                     case 10:
                         cout << "Kode buku: ";
                         cin >> kode;
-                        showAnggotaByBuku(anggotaList, kode); // Sebelumnya: bukuList
+                        showAnggotaByBuku(anggotaList, kode);
                         break;
                     case 11:
                         cout << "ID anggota yang dihapus: ";
@@ -165,7 +165,7 @@ int main() {
                     case 12:
                         cout << "Kode buku yang dihapus: ";
                         cin >> kode;
-                        deleteBuku(anggotaList, bukuList, kode); // Sebelumnya: hanya bukuList
+                        deleteBuku(anggotaList, bukuList, kode); 
                         cout << "Permintaan penghapusan buku diproses." << endl;
                         break;
                 }
